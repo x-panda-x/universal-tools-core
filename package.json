@@ -1,0 +1,23 @@
+{
+  "name": "universal-tools-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable local text, date and calculation functions from Universal Tools",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=threads --poolOptions.threads.singleThread",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "diff": "8.0.4"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "1.6.1",
+    "@types/node": "20.19.43"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
